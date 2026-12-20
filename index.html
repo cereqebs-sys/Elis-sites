@@ -1,0 +1,265 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Elisângela Barbosa | Neuropsicanalista Clínica</title>
+<meta name="description" content="Conheça Elisângela Barbosa e o atendimento on-line em neuropsicanálise clínica para jovens, adultos e idosos.">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(CormorantGaramond_400Regular.woff);font-display:swap}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;src:url(CormorantGaramond_400Regular_Italic.woff);font-display:swap}
+@font-face{font-family:"DM Sans";src:url(DMSans_400Regular.woff);font-display:swap}
+@font-face{font-family:"DM Sans";font-weight:700;src:url(DMSans_700Bold.woff);font-display:swap}
+*{box-sizing:border-box}
+:root{--paper:#FBF7F4;--ink:#1A1A1A;--olive:#312D1A;--sage:#8C8569;--cream:#F7F1EC;--taupe:#C4B2A3;--radius:clamp(22px,3vw,48px)}
+body{margin:0;background:#ebe4db;color:var(--ink);padding:2vw;font:16px/1.6 "DM Sans",Arial,sans-serif}
+main,footer{max-width:1500px;margin:auto}
+main{background:var(--paper);border-radius:var(--radius) var(--radius) 0 0}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{font:inherit;border:0;background:none;padding:0}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}
+:focus-visible{outline:3px solid var(--taupe);outline-offset:4px}
+.stage{display:grid;grid-template-columns:47% 53%;grid-template-rows:auto 1fr auto;position:relative;padding:0 5% 5%;column-gap:0}
+header,nav,.bottom,.controls,.pill,footer,.scroll,.label{display:flex;align-items:center}
+header,footer,.bottom{justify-content:space-between}
+header{grid-area:1/1/2/3;height:clamp(114px,9vw,138px);z-index:3;position:relative}
+.brand{height:84%;aspect-ratio:1.32;position:relative;overflow:hidden}
+.brand img{position:absolute;width:135%;left:-16%;top:-38%;filter:brightness(.16) sepia(.6)}
+nav{gap:clamp(18px,3.2vw,62px);font-size:15px;font-weight:500}
+.pill{width:max-content;gap:20px;border-radius:50px;background:var(--olive);color:var(--paper);padding:12px 23px;font-size:14px;font-weight:600;border:1px solid var(--olive)}
+.pill span{font-size:18px}
+#menu,.shade{display:none}
+video{min-width:0;grid-area:2/2/4/3;width:100%;height:100%;min-height:0;max-height:720px;object-fit:cover;border-radius:30% 30% 30% 6% / 32% 32% 32% 6%;filter:saturate(.79);align-self:center;aspect-ratio:1.12}
+article{min-width:0;grid-area:2/1/3/2;align-self:center;padding:clamp(38px,5vw,86px) 0 34px}
+.label,.scroll{font-size:14px;gap:12px}
+.label:before{content:'';width:32px;height:1px;background:currentColor}
+h1,h2,summary{font:400 clamp(44px,4.7vw,72px)/1.01 'Cormorant Garamond',Georgia,serif;letter-spacing:-.04em;margin:18px 0 30px;text-wrap:balance}
+h1 i{color:var(--olive)}
+article .pill{background:transparent;color:var(--olive)}
+article .pill:hover{border-color:var(--sage)}
+.intro{max-width:385px;width:90%;margin:0 0 28px;font-size:16px}
+.bottom{grid-area:3/1/4/2;margin-right:12%;padding-top:20px;border-top:1px solid var(--taupe);gap:12px}
+.controls{gap:10px;font-size:13px}
+.track{width:55px;background:var(--taupe);height:1px}.track div{background:var(--olive);height:2px;width:50%;transition:width .4s}
+.circle{border-radius:50%;border:1px solid var(--taupe);height:42px;width:42px;font-size:20px}
+.circle:hover{background:var(--olive);color:var(--paper);text-decoration:none}
+section{display:grid;gap:6%;border-radius:var(--radius) var(--radius) 0 0;padding:6%}
+#sobre{grid-template-columns:39% 55%;align-items:center;background:linear-gradient(106deg,#8C8569 12%,#6E694F 43%);color:var(--paper);padding-bottom:calc(6% + var(--radius))}
+.portrait{border-radius:115px 24px 115px 24px;overflow:hidden;border:2px solid #F7F1ECBB;width:100%;max-width:440px;justify-self:center}
+.portrait img{width:100%;height:auto;display:block;transform-origin:50% 30%}
+@keyframes kenBurns{from{transform:scale(1)}to{transform:translate(1%,-1.3%) scale(1.095)}}
+@media(prefers-reduced-motion:no-preference){.portrait img{animation:kenBurns 12s ease-in-out infinite alternate}}
+h2{font-size:clamp(33px,3.2vw,48px);line-height:1.08}
+#sobre p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;font-size:clamp(16px,1.23vw,18px)}
+#sobre p:last-child{margin-bottom:0}
+#atendimento{grid-template-columns:40% 54%;margin-top:calc(-1 * var(--radius));background:var(--paper);position:relative}
+details{margin-bottom:10px;padding:20px 24px;border-radius:14px;background:var(--cream)}
+summary{font-size:clamp(22px,1.9vw,29px);list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;margin:0;line-height:1.16;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font:20px 'DM Sans'}
+details[open] summary:after{content:'−'}
+details[open]{background:#e8dfd4}details p{margin-bottom:0}
+footer{padding:30px 6%;background:var(--ink);color:var(--cream);border-radius:0 0 var(--radius) var(--radius);font-size:14px}
+@media(max-width:1050px){.scroll{display:none}#sobre{background:#6E694F}}
+@media(max-width:840px){
+body{padding:0}
+header{height:96px}.stage{display:flex;flex-direction:column;padding:0 6% 8%}
+#menu{display:block;color:var(--paper);background:var(--olive);padding:9px 18px;border-radius:30px;font-size:14px}
+nav{display:none}nav.open{display:flex;position:absolute;top:100%;right:0;background:var(--paper);padding:24px;flex-direction:column;border-radius:18px;box-shadow:0 10px 30px #312D1A30}
+video{order:2;height:clamp(260px,68vw,420px);border-radius:72px 72px 72px 16px}
+article{padding:14px 0 28px;width:100%}h1{font-size:clamp(35px,10vw,46px);margin:12px 0 16px}
+.intro{width:100%;margin-bottom:20px}.pill{padding:10px 15px;gap:10px;font-size:13px}
+.bottom{order:3;margin:0;border:0;padding-top:14px}
+section{display:block;padding:42px 7%}.portrait{width:min(100%,320px);margin:0 auto 36px;border-radius:80px 16px}
+#sobre{padding-bottom:68px}details{padding:18px}footer{font-size:12px}
+}
+
+body{padding:0}
+main{max-width:none;background:transparent}
+section,footer{max-width:1500px;margin-inline:auto}
+.stage{display:flex;flex-direction:column;isolation:isolate;min-height:100vh;min-height:100svh;padding:0 6vw 4vh;color:var(--paper);background:var(--olive)}
+.stage video,.shade{display:block;position:absolute;inset:0;width:100%;height:100%;max-height:none;border-radius:0;aspect-ratio:auto;object-fit:cover;pointer-events:none;z-index:-2}
+.shade{z-index:-1;background:linear-gradient(90deg,#201e12dc,transparent 75%),linear-gradient(#1a1a1a9c,transparent 33%,transparent 65%,#1a1a1a99)}
+.brand img{filter:none}
+header{border-bottom:1px solid #fbf7f44d}
+article{align-self:flex-start;margin:auto 0;padding:32px 0}
+h1 i{color:var(--cream)}
+article .pill,.circle{color:var(--paper);border-color:var(--paper)}
+.bottom{margin:0;border:none;padding:0}
+.track div{background:var(--paper)}
+nav.open{color:var(--ink)}
+@media(max-width:840px){.shade{background:linear-gradient(#1a1a1a88,transparent 28%,#1a1a1aae 58%,#1a1a1ae6)}article{margin:auto 0 0;padding:40px 0 32px}}
+@media(max-height:600px){header{height:62px}article{padding:12px 0}h1{font-size:clamp(26px,8vh,42px);margin:8px 0}.intro{display:none}.stage{padding-bottom:10px}.pill{padding:6px 14px}}
+article .solid{position:relative;isolation:isolate;touch-action:manipulation}article .solid:hover{text-decoration:none;border-color:var(--paper)}article .solid.puffed{border-color:transparent}article .solid canvas{position:absolute;pointer-events:none;z-index:-1;left:-21px;top:-21px;width:calc(100% + 42px);height:calc(100% + 42px)}article .solid strong{display:flex;gap:inherit;align-items:center;font:inherit}
+#temas{display:block;background:var(--paper);border-radius:0;padding:clamp(46px,6vw,90px) 5%}
+.acolhida{display:grid;grid-template-columns:35% 1fr;gap:6%;align-items:center;margin-bottom:38px}
+.acolhida h2{font-size:clamp(42px,4.7vw,76px);margin:0}.acolhida i{display:block;color:#6E694F}
+.acolhida p{text-align:justify;text-align-last:left;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3;max-width:720px;margin:0 0 14px}.temas{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,24px)}
+.temas>button{overflow:hidden;border-radius:10%;position:relative;aspect-ratio:4/5}
+.temas img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1)}
+@media(prefers-reduced-motion:no-preference){.temas img{transition:transform .5s}.temas button:is(:hover,:focus-visible) img{transform:scale(1.095)}}
+.temas dialog{border:0;border-radius:24px;padding:clamp(24px,4vw,50px);width:min(520px,90vw);color:var(--ink);background:var(--paper)}
+.temas dialog::backdrop{background:#1a1a1ab0}.temas dialog h2{margin:0 0 20px;font-size:36px;color:var(--olive)}.temas form{margin-top:26px}
+@media(max-width:950px){.temas{grid-template-columns:repeat(3,1fr)}.acolhida{display:block}.acolhida h2{margin-bottom:24px}.acolhida i{display:inline}}
+@media(max-width:640px){.temas{grid-template-columns:repeat(2,1fr)}.temas>button:last-of-type{grid-column:1/-1;width:calc(50% - 6px);justify-self:center}#temas{padding-inline:6%}}
+
+.gallery{--size:min(400px,36vw);margin-inline:-5.55%}
+.flow{perspective:1600px;overflow:hidden;padding:28px 0 38px;touch-action:pan-y pinch-zoom}
+.flow .temas{position:relative;width:var(--size);aspect-ratio:4/5;margin:auto;display:block;transform-style:preserve-3d}
+.flow .temas>button,.flow .temas>button:last-of-type{position:absolute;inset:0;width:100%;height:100%;border-radius:8%;box-shadow:0 14px 26px #312D1A24;transform:var(--position);user-select:none;-webkit-user-select:none}
+.flow .temas>button:after{content:"";position:absolute;inset:0;background:#1a1a1a;opacity:var(--dim)}
+.flow .temas>button:focus-visible{outline:3px solid #312D1A}
+.pager{display:flex;gap:22px;align-items:center;justify-content:center}
+.pager button{border:1px solid var(--sage);border-radius:50%;width:44px;height:44px;font-size:22px;color:var(--olive)}
+.pager button:hover{background:var(--olive);color:var(--paper);text-decoration:none}
+.pager output{font-variant-numeric:tabular-nums;font-size:15px}
+.hint{text-align:center;margin:14px auto 0;padding:0 20px;font-size:14px;color:#625e48}
+@media(max-width:750px){.gallery{--size:min(65vw,330px)}.flow{padding:16px 0 28px}}
+@media(prefers-reduced-motion:no-preference){
+.flow.ready .temas>button,.flow.ready .temas>button:after{transition:transform .6s cubic-bezier(.22,1,.36,1),opacity .6s cubic-bezier(.22,1,.36,1)}
+}
+.flow .temas>button img{object-fit:contain;transform:none}.flow .temas>button:is(:hover,:focus-visible) img{transform:none}
+
+#contato{background:var(--olive);color:var(--paper);align-items:center}
+#contato p{max-width:460px}#contato h2{margin-bottom:16px}
+.canais a{display:grid;grid-template-columns:1fr auto;align-items:center;border-top:1px solid #c4b2a377;padding:20px 0;gap:4px}
+.canais a:last-child{border-bottom:1px solid #c4b2a377}
+.canais span{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:#e3d9cb}
+.canais strong{font-size:clamp(17px,1.65vw,24px);font-weight:400;overflow-wrap:anywhere}
+.canais b{grid-column:2;grid-row:1/3;font-size:25px;font-weight:400}
+#queda{opacity:0;object-position:50% 50%;filter:none}
+#inicio.film{height:255svh;background:var(--paper)}
+.film .stage{position:sticky;top:0;overflow:hidden;background:var(--paper)}
+.film .stage :is(article,header,.bottom){opacity:var(--copy,1)}
+.film .stage .shade{opacity:var(--dimfilm,1)}
+.film #queda{opacity:var(--reel,0)}
+.film #a{opacity:var(--base,1)}
+.film .stage video{transform:scale(var(--zoom,1));transform-origin:50% 44%}
+.film .stage:focus-within :is(header,article,.bottom):focus-within{opacity:1}
+.film+#temas{position:relative;margin-top:-33svh;background:var(--paper);border-radius:var(--radius) var(--radius) 0 0}
+#bar{transition:none}
+@media(max-width:1050px){nav{gap:16px;font-size:14px}}
+@media(max-width:840px){.contato-btn,.canais{margin-bottom:28px}.canais{margin-top:32px}.film+#temas{margin-top:-24svh}.stage .scroll{display:flex;font-size:0;gap:0}.scroll span{font-size:22px}}
+@media(min-aspect-ratio:2/1){.stage video{object-position:50% 48%}}
+
+.stage h1 i{color:var(--taupe);text-shadow:0 2px 12px #1a1a1ac9}
+#contato{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+#mensagem{background:var(--cream);color:var(--olive);padding:clamp(22px,3vw,44px);border-radius:26px}
+#mensagem h3{font:400 clamp(29px,3vw,40px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 22px}
+#mensagem label{display:block;margin:18px 0 6px;font-size:15px}
+#mensagem input,#mensagem textarea{display:block;width:100%;padding:12px 15px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--sage);border-radius:12px;resize:vertical}
+#mensagem p{font-size:14px;line-height:1.5;margin:10px 0 0;color:#544e40}
+.opcoes{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:24px;font-size:14px}
+#mensagem :focus-visible{outline-color:var(--olive)}
+@media(max-width:840px){#mensagem{margin-top:26px}}
+#atendimento .foto-encontro{display:block;box-shadow:0 16px 36px -8px rgba(66,49,31,.28),0 4px 10px rgba(66,49,31,.08);width:min(100%,360px);height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 31%;border-radius:24px 72px 24px 24px;margin-top:26px}
+@media(max-width:840px){#atendimento .foto-encontro{margin:24px 0 34px}}
+
+#duvidas{display:flex;flex-direction:column}
+.stage header{isolation:isolate;border:0}
+.stage header:before{content:"";position:absolute;inset:0 -6vw -45%;background:linear-gradient(#211f14aa,#312d1a77 49%,transparent);z-index:-1;pointer-events:none}
+.stage header nav a,.stage header #menu{background:transparent;color:#fffaf3;font-weight:600;text-shadow:0 1px 5px #211e13aa}
+.stage header :is(.pill,#menu){border:1px solid #fbf7f4b3}
+.stage header nav.open{background:#312d1aec;backdrop-filter:blur(14px)}
+.stage header .brand img{filter:drop-shadow(0 1px 3px #312d1a99)}
+</style>
+<main><div id="inicio"><div class="stage">
+<video id="a" muted autoplay loop playsinline preload="auto" poster="hero.jpg" src="hero.mp4"></video><video id="queda" muted playsinline preload="auto" aria-hidden="true" src="queda.mp4"></video><div class="shade"></div>
+<header><a class="brand" href="#inicio"><img alt="Elisângela Silva — psicanalista clínica" src="borboleta.png"></a>
+<button id="menu" aria-expanded="false">Menu ☰</button><nav><a href="#inicio">Início</a><a href="#temas">Temas</a><a href="#sobre">Sobre mim</a><a href="#atendimento">Atendimento</a><a href="#duvidas">Dúvidas frequentes</a><a class="pill" href="#contato">Contato <span>↘</span></a></nav></header>
+<article><div class="label">Atendimento online</div><h1>Existe uma história<br>por trás do que<br><i>você sente.</i></h1><a class="pill solid" href="#atendimento"><strong>Como funciona o atendimento <span>↗</span></strong></a></article>
+<div class="bottom"><div class="controls"><span id="num">01</span><div class="track"><div id="bar"></div></div>02</div><button class="scroll">Role para explorar <span>↓</span></button><div class="controls"><button class="circle" aria-label="Cena anterior">←</button><button class="circle" aria-label="Próxima cena">→</button></div></div>
+</div></div>
+<section id="temas" aria-labelledby="pergunta">
+<div class="acolhida"><h2 id="pergunta">O que te traz <i>até aqui?</i></h2>
+<div><p>Nem sempre é fácil encontrar palavras para o que sentimos ou entender por que certas situações nos fazem sofrer. O que vivemos ao longo da vida influencia a forma como nos vemos, construímos vínculos e nos relacionamos com outras pessoas.</p>
+<p>Na neuropsicanálise, a escuta psicanalítica se une aos conhecimentos da neurociência. Você pode começar pelo que mais pesa hoje, mesmo que ainda seja difícil explicar. Vamos explorar juntos, no seu tempo, como essas emoções se ligam à sua história.</p></div></div>
+<div class="gallery" role="group" aria-roledescription="carrossel" aria-label="Temas de atendimento">
+<div class="flow"><div class="temas"><button type="button" aria-haspopup="dialog" aria-controls="tema0"><img loading="lazy" src="autoestima.webp" alt="Autoestima e identidade"></button><dialog id="tema0" aria-labelledby="titulo0"><h2 id="titulo0">Autoestima e identidade</h2><p>Quando você se compara com outras pessoas, o que costuma dizer a si mesmo? Às vezes, a vontade de corresponder às expectativas de quem amamos deixa pouco espaço para perceber o que queremos. Podemos conversar sobre como você se vê e o que faz sentido para você.</p><form method="dialog"><button class="pill">Fechar</button></form></dialog><button type="button" aria-haspopup="dialog" aria-controls="tema1"><img loading="lazy" src="infancia.webp" alt="Traumas e experiências da infância"></button><dialog id="tema1" aria-labelledby="titulo1"><h2 id="titulo1">Traumas e experiências da infância</h2><p>Algumas lembranças da infância ainda podem despertar medo, vergonha ou tristeza. Você escolhe o que deseja contar e em que momento. Podemos começar pelo que está difícil hoje.</p><form method="dialog"><button class="pill">Fechar</button></form></dialog><button type="button" aria-haspopup="dialog" aria-controls="tema2"><img loading="lazy" src="vinculos.webp" alt="Relacionamentos e vínculos afetivos"></button><dialog id="tema2" aria-labelledby="titulo2"><h2 id="titulo2">Relacionamentos e vínculos afetivos</h2><p>Você percebe que, em relações diferentes, acaba vivendo conflitos parecidos? Podemos explorar o que acontece quando você tenta expressar uma necessidade, colocar um limite ou lidar com a possibilidade de afastamento.</p><form method="dialog"><button class="pill">Fechar</button></form></dialog><button type="button" aria-haspopup="dialog" aria-controls="tema3"><img loading="lazy" src="perdas.webp" alt="Lutos e perdas"></button><dialog id="tema3" aria-labelledby="titulo3"><h2 id="titulo3">Lutos e perdas</h2><p>Uma ausência pode se fazer sentir em uma data especial ou em pequenos hábitos do dia a dia. Seja pela morte de alguém querido, pelo fim de uma relação ou por um futuro que você imaginou e não se realizou, há espaço para falar da saudade e das mudanças no seu tempo.</p><form method="dialog"><button class="pill">Fechar</button></form></dialog><button type="button" aria-haspopup="dialog" aria-controls="tema4"><img loading="lazy" src="ansiedade-depressao.webp" alt="Ansiedade e depressão"></button><dialog id="tema4" aria-labelledby="titulo4"><h2 id="titulo4">Ansiedade e depressão</h2><p>Talvez você passe horas imaginando o que pode dar errado. Ou perceba que tarefas simples exigem muito esforço e que aquilo que antes dava prazer perdeu a graça. Se a preocupação e o desânimo aparecem juntos ou em momentos diferentes, podemos começar pelo que mais pesa no seu dia.</p><form method="dialog"><button class="pill">Fechar</button></form></dialog></div></div>
+<div class="pager"><button aria-label="Tema anterior">←</button><output aria-live="polite"></output><button aria-label="Próximo tema">→</button></div>
+<p class="hint">Toque ou clique em qualquer imagem para ler sobre o tema.</p>
+</div></section>
+<section id="sobre"><div class="portrait"><img src="consultorio.webp" width="878" height="1536" loading="lazy" alt="Elisângela Barbosa, neuropsicanalista clínica"></div><div><div class="label">Sobre mim</div><h2>Prazer, sou <i>Elisângela Barbosa!</i></h2>
+<p>Sou psicanalista com formação em Neuropsicanálise, graduada em Letras e graduanda em Psicologia. Minha trajetória é movida pelo desejo de compreender a mente humana e acolher as diferentes formas de sentir e existir.</p>
+<p>Minha prática clínica integra a sensibilidade da escuta psicanalítica aos conhecimentos da neurociência, respeitando a singularidade de cada história.</p>
+<p>Acredito que todos nós precisamos de um espaço onde possamos ser verdadeiramente ouvidos, expressar nossas emoções e compartilhar nossas vulnerabilidades sem medo de julgamentos.</p>
+<p>Quero oferecer a você esse espaço de cuidado, confiança e acolhimento, acompanhando seu processo de autoconhecimento e transformação, respeitando seu tempo e sua maneira de estar no mundo.</p>
+<p>Será um prazer caminhar ao seu lado na descoberta de novas possibilidades de sentir, compreender e viver.</p></div></section>
+<section id="atendimento"><div><div class="label">Atendimento on-line</div><h2>Como funciona<br><i>o primeiro encontro?</i></h2><a class="pill contato-btn" href="#contato">Falar comigo <span>↘</span></a><img class="foto-encontro" src="primeiro-encontro.webp" alt="Elisângela Barbosa de blazer branco no consultório" width="878" height="1536" loading="lazy"></div><div id="duvidas">
+<details open><summary>Por onde começar?</summary><p>Você pode contar o que motivou a procura pelo atendimento agora. Vamos conversar sobre o que espera desse espaço e combinar os próximos passos.</p></details>
+<details><summary>Como me preparar para a sessão?</summary><p>Escolha um lugar reservado, com conexão estável, onde você possa falar com privacidade. Se preferir, use fones de ouvido.</p></details>
+<details><summary>Preciso saber explicar o que sinto?</summary><p>Não. Você pode começar com uma cena do seu dia ou uma pergunta que tem voltado à sua cabeça. Também há espaço para pausas e silêncio.</p></details>
+<details><summary>Com que frequência acontecem as sessões?</summary><p>Conversamos sobre a frequência dos encontros considerando sua demanda e a disponibilidade de horários.</p></details>
+<details><summary>Como consultar valores e disponibilidade?</summary><p>Pelo <a href="https://wa.me/5581991221719" target="_blank" rel="noopener noreferrer"><u>WhatsApp</u></a>, você pode consultar o valor das sessões, os horários disponíveis e esclarecer dúvidas antes de agendar.</p></details>
+<details><summary>Você atende por convênio?</summary><p>Não atendo por convênio. Meus atendimentos são exclusivamente particulares.</p></details></div></section><section id="contato" aria-labelledby="falar"><div><div class="label">Contato</div><h2 id="falar">Vamos <i>conversar?</i></h2><p>Para saber os horários disponíveis ou marcar seu primeiro encontro, escolha como prefere falar comigo.</p>
+<div class="canais"><a href="https://wa.me/5581991221719" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>(81) 99122-1719</strong><b aria-hidden="true">↗</b></a>
+<a href="mailto:cereqebs@gmail.com"><span>E-mail</span><strong>cereqebs@gmail.com</strong><b aria-hidden="true">↗</b></a></div></div>
+<form id="mensagem" aria-labelledby="escrever" autocomplete="on">
+<h3 id="escrever">Escreva sua mensagem</h3>
+<label for="nome">Como posso chamar você?</label>
+<input id="nome" autocomplete="given-name" required maxlength="60" placeholder="Seu nome" pattern=".*\S.*">
+<label for="texto">Mensagem</label>
+<textarea id="texto" rows="4" maxlength="500" required placeholder="Olá, gostaria de saber quais horários estão disponíveis." aria-describedby="privacidade"></textarea>
+<p id="privacidade">Para preservar sua privacidade, evite incluir informações clínicas.</p>
+<div class="opcoes"><button class="pill" type="submit" value="whatsapp">Abrir no WhatsApp ↗</button><button type="submit" value="email">Abrir no e-mail ↗</button></div>
+<p>Revise e envie a mensagem no aplicativo escolhido.</p>
+</form></section></main>
+<footer>Elisângela Barbosa<a href="#inicio">Voltar ao início ↑</a></footer>
+<script>
+// Coverflow Gallery — Originkit, adapted for native dialog triggers.
+(()=>{
+ const root=document.querySelector('.gallery'),flow=root.querySelector('.flow')
+ const cards=[...flow.querySelectorAll('.temas>button')],n=cards.length
+ let active=0,start=null,blockedUntil=0
+ function show(index){
+   active=(index+n)%n
+   cards.forEach((card,i)=>{
+     let rel=i-active
+     if(rel>n/2)rel-=n
+     if(rel< -n/2)rel+=n
+     const d=Math.abs(rel)
+     card.style.setProperty('--position','translateX('+rel*60+'%) translateZ('+(-240*d)+'px) rotateY('+(-12*rel)+'deg) rotateZ('+8*rel+'deg) scale('+(1-.16*d)+')')
+     card.style.setProperty('--dim',d?'.4':'0')
+     card.setAttribute('aria-current',String(!d))
+     card.tabIndex=d?-1:0
+   })
+   root.querySelector('output').textContent='0'+(active+1)+' / 0'+n
+ }
+ show(0)
+ requestAnimationFrame(()=>requestAnimationFrame(()=>flow.classList.add('ready')))
+ cards.forEach((card,i)=>{
+   card.querySelector('img').draggable=false
+   const dialog=document.getElementById(card.getAttribute('aria-controls'))
+   card.onclick=e=>{
+     if(e.detail&&performance.now()<blockedUntil)return
+     show(i)
+     dialog.showModal()
+   }
+   dialog.addEventListener('click',e=>{
+     if(e.target!==dialog)return
+     const b=dialog.getBoundingClientRect()
+     if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()
+   })
+ })
+ root.querySelectorAll('.pager button').forEach((b,i)=>b.onclick=()=>show(active+(i?1:-1)))
+ root.addEventListener('keydown',e=>{
+   if(e.target.closest('dialog')||!['ArrowLeft','ArrowRight'].includes(e.key))return
+   e.preventDefault()
+   show(active+(e.key==='ArrowRight'?1:-1))
+   cards[active].focus({preventScroll:true})
+ })
+ flow.onpointerdown=e=>{
+   if(!e.isPrimary||e.target.closest('dialog'))return
+   start=[e.clientX,e.clientY,e.pointerId]
+   blockedUntil=0
+ }
+ flow.onpointercancel=()=>start=null
+ window.addEventListener('pointerup',e=>{
+   if(!start||e.pointerId!==start[2])return
+   const x=e.clientX-start[0],y=e.clientY-start[1]
+   start=null
+   if(Math.abs(x)>35&&Math.abs(x)>Math.abs(y)){
+     blockedUntil=performance.now()+450
+     show(active+(x<0?1:-1))
+   }
+ })
+})()
+const q=s=>document.querySelector(s),v=q('video'),title=q('h1'),first=title.innerHTML;
+function menu(open){q('nav').classList.toggle('open',open);q('#menu').setAttribute('aria-expanded',open)}
+q('#menu').onclick=()=>menu(!q('nav').classList.contains('open'));q('nav').onclick=()=>menu(false);onkeydown=e=>{if(e.key==='Escape')menu(false)}
+</script><script src="veludo.js"></script><script src="cinema.js"></script><script src="contato.js"></script></html>
