@@ -1,9 +1,5 @@
 {
-  "redirects": [
-    {
-      "source": "/:path*",
-      "destination": "https://elisangelabarbosapsi.netlify.app/:path*",
-      "permanent": false
-    }
-  ]
+  "git": {
+    "deploymentEnabled": false
+  }
 }
